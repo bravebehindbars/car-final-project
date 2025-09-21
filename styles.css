@@ -1,0 +1,182 @@
+body {
+  background-image: url(bugatti.png);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: 1950px 1000px;
+}
+h1 {
+  color: blue;
+}
+.luxurycars{
+  text-shadow: 4px 4px 4px white;
+  font-size:  50px;
+}
+h3 {
+  color: red;
+  font-size: 40px;
+  text-shadow:  2px 2px 2px gray;
+}
+p {
+  color: white;
+}
+#navbar> h2 {
+  padding: 10px 10px;
+  display: inline;
+  width:  15px;
+  color: blue;
+}
+#navbar> h2:hover {
+  background-color: yellowgreen;
+  border-color: black;
+}
+div {
+  border-color:black ;
+  border-style:inline;
+  border-width:3px;
+  width: 5px;
+  margin: 150px;
+}
+.container{
+  display: flex;
+  margin: auto;
+  flex-direction: column;
+  flex-wrap: wrap;
+  height: 700px;
+  width:  700px;
+  justify-content: space-evenly;
+}
+.BMWi8{
+  background-image: url(BMWi8.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 40px;
+  padding-top: 100px;
+  padding-bottom: 100px;
+  color: yellow;
+  text-shadow:  2px 2px 2px black;
+}
+.McLaren{
+  background-image: url(McLaren.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 40px;
+  padding-top: 100px;
+  padding-bottom: 100px;
+  color: yellow;
+  text-shadow:  2px 2px 2px black;
+}
+.Lamborghini{
+  background-image: url(Lamborghini.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 40px;
+  padding-top: 100px;
+  padding-bottom: 100px;
+  color: yellow;
+  text-shadow:  2px 2px 2px black;
+}
+.bugatti{
+ background-image: url(bugatti.png);
+ background-repeat: no-repeat;
+ background-size: cover;
+ padding: 40px;
+ padding-top: 100px;
+ padding-bottom: 100px;
+ color: yellow;
+  text-shadow:  2px 2px 2px black;
+}
+.rollsroyce{
+ background-image: url(rollsroyce.png);
+ background-repeat: no-repeat;
+ background-size: cover;
+ padding: 40px;
+ padding-top: 100px;
+ padding-bottom: 100px;
+ color: yellow;
+  text-shadow:  2px 2px 2px black;
+}
+.AstonMartin{
+ background-image: url(AstonMartin.png);
+ background-repeat: no-repeat;
+ background-size: cover;
+ padding: 40px;
+ padding-top: 100px;
+ padding-bottom: 100px;
+ color: yellow;
+  text-shadow:  2px 2px 2px black;
+}
+.lotus{
+ background-image: url(lotus.jpg);
+ background-repeat: no-repeat;
+ background-size: fixed;
+ padding: 40px;
+ padding-top: 100px;
+ padding-bottom: 50px;
+ color: yellow;
+  text-shadow:  2px 2px 2px black;
+}
+.Cybertruck{
+  background-image: url(Cybertruck.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 40px;
+  padding-top: 100px;
+  padding-bottom: 100px;
+  color: yellow;
+  text-shadow:  2px 2px 2px black;
+}
+#container> h3 {
+  display: flex;
+  flex-direction: column;
+  align-content: space-evenly;
+}
+#navbar2 {
+  padding: 10px 10px;
+  display: inline;
+  width:  15px;
+  color: blue;
+  width: 50px;
+}
+.dropbtn {
+  background-color: #3498DB;
+  color: white;
+  padding: 16px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+}
+.dropbtn:hover, .dropbtn:focus {
+  background-color: #2980B9;
+}
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top:  10px;
+  left: 550px;
+  background-color: #f1f1f1;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+.dropdown-content a:hover {background-color: #ddd;}
+.show {display:block;}
+
+form{
+position: fixed;
+bottom: 10px;
+right: 10px;
+z-index: 999;
+}
+.scroll-container{
+width: 600px;
+}
